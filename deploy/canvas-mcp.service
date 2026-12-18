@@ -1,0 +1,12 @@
+[Unit]
+Description=Canvas MCP server
+
+[Service]
+WorkingDirectory=%h/canvas-mcp
+ExecStart=%h/canvas-mcp/.venv/bin/python -m canvas_mcp
+Restart=always
+RestartSec=5
+NoNewPrivileges=true
+
+[Install]
+WantedBy=default.target

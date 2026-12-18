@@ -1,0 +1,10 @@
+[Unit]
+Description=Separate Tailscale connection for the Canvas MCP server
+
+[Service]
+ExecStart=/usr/sbin/tailscaled --tun=userspace-networking --port=0 --statedir=%h/canvas-mcp/tailscale --socket=%h/canvas-mcp/tailscale/ts.sock
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=default.target

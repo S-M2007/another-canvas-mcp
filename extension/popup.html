@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>My Canvas Sync</title>
+    <style>
+      :root { color-scheme: light dark; }
+      body { width: 290px; margin: 0; padding: 16px; font: 14px/1.45 system-ui, sans-serif; }
+      h1 { margin: 0 0 8px; font-size: 16px; }
+      p { margin: 0 0 12px; overflow-wrap: anywhere; }
+      .error { color: light-dark(#b3261e, #ffb4ab); }
+      .quiet { opacity: 0.7; font-size: 12px; }
+      label { display: block; margin: 10px 0 4px; }
+      input { box-sizing: border-box; width: 100%; padding: 7px; font: inherit; }
+      button { width: 100%; padding: 8px; font: inherit; cursor: pointer; }
+      form button { margin-top: 12px; }
+      details { margin-top: 14px; }
+    </style>
+  </head>
+  <body>
+    <h1>My Canvas Sync</h1>
+    <p id="status" role="status"></p>
+    <p id="last" class="quiet"></p>
+    <button id="sync">Sync now</button>
+    <p id="login" hidden><a id="canvas-link" target="_blank">Open Canvas</a></p>
+    <details id="setup">
+      <summary>Settings</summary>
+      <form id="form">
+        <label for="canvas">Canvas address</label>
+        <input id="canvas" type="text" inputmode="url" required placeholder="yourschool.instructure.com" />
+        <label for="server">Server address</label>
+        <input id="server" type="url" required value="http://localhost:8787" />
+        <label for="key">Sync key</label>
+        <input id="key" type="password" autocomplete="off" required />
+        <button>Save and sync</button>
+      </form>
+    </details>
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>

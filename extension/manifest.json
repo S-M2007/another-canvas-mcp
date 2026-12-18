@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "My Canvas Sync",
+  "version": "0.4.0",
+  "description": "Copies your own Canvas courses, assignments, announcements and files to your own server.",
+  "minimum_chrome_version": "120",
+  "permissions": ["alarms", "storage"],
+  "host_permissions": ["https://*.inscloudgate.net/*", "https://*.canvas-user-content.com/*", "http://localhost/*", "http://127.0.0.1/*"],
+  "optional_host_permissions": ["https://*/*"],
+  "background": { "service_worker": "background.js", "type": "module" },
+  "action": { "default_popup": "popup.html", "default_title": "My Canvas Sync" }
+}

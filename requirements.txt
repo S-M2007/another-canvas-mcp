@@ -1,0 +1,7 @@
+mcp>=2.3,<3
+starlette>=1.11,<2
+uvicorn>=0.58,<1
+python-dotenv>=1.2,<2
+tzdata
+pypdfium2>=5.15,<6
+pillow>=12
